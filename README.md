@@ -5,8 +5,6 @@ Computer Science graduate and MSc student in **Software Engineering and IT Manag
 I am interested in **Software Engineering**, **Backend Development**, **Database Systems** and **IT Project Management**.  
 My academic and personal projects focus on software design, database modeling, code quality, system organization and project documentation.
 
-Alongside my studies, I work in the **Public Administration**, where I have developed responsibility, precision, organizational skills, effective communication and teamwork in a structured professional environment.
-
 ## Current focus
 
 - Java and object-oriented programming
@@ -34,12 +32,6 @@ The project includes lexical analysis, parsing, AST construction and semantic an
 
 ### Database Design Project
 Academic project focused on database modeling, ER diagrams, logical design, normalization and SQL queries.
-
-### Web / E-commerce Project
-Project involving the configuration and organization of a Shopify-based e-commerce platform.
-
-### RPG Game Design Project
-Personal project focused on game systems design, narrative design and prototyping with RPG Maker XP and Pokémon Essentials.
 
 ## Contacts
 
